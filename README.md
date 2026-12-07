@@ -3,7 +3,7 @@
 Ejercicios de guitarra — PDF gratis · ギターの練習 — 無料PDF
 
 **Find your exercise by number:** https://matecocido-guitar.github.io/guitar-daily-exercises/  
-Videos: [Tabs on MuseScore on YouTube](https://www.youtube.com/@tabsonmusescore)
+Videos: [MateTabs on YouTube](https://www.youtube.com/channel/UCBrOw7RW5_MpAwRLMLSLJ_g)
 
 ## Classical guitar · based on real pieces
 
