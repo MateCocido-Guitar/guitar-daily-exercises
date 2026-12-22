@@ -165,4 +165,4 @@ Guitarra clásica · basados en obras reales · クラシックギター · 名�
 | 104 | Gypsy Swing | Gypsy Jazz | [PDF](https://github.com/MateCocido-Guitar/guitar-daily-exercises/blob/main/Series-2/EOTD_Gypsy-Swing_104.pdf) |
 | 107 | Neoclassical Lament | Neoclassical | [PDF](https://github.com/MateCocido-Guitar/guitar-daily-exercises/blob/main/Series-2/EOTD_Neoclassical-Lament_107.pdf) |
 
-If these help you, you can support the channel on [Ko-fi](https://ko-fi.com/04under).
+If these help you, you can support the channel on [Ko-fi](https://ko-fi.com/matetabs).
