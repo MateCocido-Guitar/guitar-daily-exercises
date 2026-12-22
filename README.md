@@ -164,5 +164,6 @@ Guitarra clásica · basados en obras reales · クラシックギター · 名�
 | 103 | Neoclassical Fifths | Neoclassical | [PDF](https://github.com/MateCocido-Guitar/guitar-daily-exercises/blob/main/Series-2/EOTD_Neoclassical-Fifths_103.pdf) |
 | 104 | Gypsy Swing | Gypsy Jazz | [PDF](https://github.com/MateCocido-Guitar/guitar-daily-exercises/blob/main/Series-2/EOTD_Gypsy-Swing_104.pdf) |
 | 107 | Neoclassical Lament | Neoclassical | [PDF](https://github.com/MateCocido-Guitar/guitar-daily-exercises/blob/main/Series-2/EOTD_Neoclassical-Lament_107.pdf) |
+| 108 | Last Saturday Evening | Romantic | [PDF](https://github.com/MateCocido-Guitar/guitar-daily-exercises/blob/main/Series-2/EOTD_Last-Saturday-Evening_108.pdf) |
 
 If these help you, you can support the channel on [Ko-fi](https://ko-fi.com/matetabs).
